@@ -1,0 +1,35 @@
+*,
+html,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+%message {
+  font-family: sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 20px 100px;
+  margin: 5px;
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+}
+
+%message:hover {
+    outline: 1px solid rgb(193, 188, 188);
+}
+
+.success {
+  @extend %message;
+  background-color: green;
+}
+.danger {
+  @extend %message;
+  background-color: red;
+}
+.info {
+  @extend %message;
+  background-color: rgb(52, 120, 143);
+}

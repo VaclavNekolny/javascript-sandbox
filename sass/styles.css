@@ -1,0 +1,36 @@
+*,
+html,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.info, .danger, .success {
+  font-family: sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 20px 100px;
+  margin: 5px;
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+}
+
+.info:hover, .danger:hover, .success:hover {
+  outline: 1px solid rgb(193, 188, 188);
+}
+
+.success {
+  background-color: green;
+}
+
+.danger {
+  background-color: red;
+}
+
+.info {
+  background-color: rgb(52, 120, 143);
+}
+
+/*# sourceMappingURL=styles.css.map */
